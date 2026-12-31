@@ -8,7 +8,22 @@
                 ],
                 "snowfall": true
             },
+            "colors": {
+                "accent": "#FFD166",
+                "background": "#7A1038",
+                "secondaryText": "#FFE3EE",
+                "text": "#FFFFFF",
+                "title": "#FFF3D6",
+                "titleGlow": "#FF9EC6"
+            },
             "end": "2027-01-04T23:59:59+08:00",
+            "heroes": [
+                {
+                    "id": "new-year-hero",
+                    "portraitPoster": "https://raw.githubusercontent.com/TheSkyAloha/Aloha-festival/main/new-year-hero.jpg",
+                    "poster": "https://raw.githubusercontent.com/TheSkyAloha/Aloha-festival/main/new-year-hero.jpg"
+                }
+            ],
             "id": "new-year-2027",
             "music": [
                 {
@@ -48,14 +63,139 @@
                     "title": "迎春花"
                 }
             ],
+            "playlists": [
+                {
+                    "id": "new-year-classics",
+                    "songs": [
+                        {
+                            "artists": [
+                                "卓依婷"
+                            ],
+                            "title": "恭喜恭喜"
+                        },
+                        {
+                            "artists": [
+                                "祖海"
+                            ],
+                            "title": "好运来"
+                        },
+                        {
+                            "artists": [
+                                "孙悦"
+                            ],
+                            "title": "欢乐中国年"
+                        },
+                        {
+                            "artists": [
+                                "李谷一"
+                            ],
+                            "title": "难忘今宵"
+                        },
+                        {
+                            "artists": [
+                                "卓依婷"
+                            ],
+                            "title": "新年好"
+                        },
+                        {
+                            "artists": [
+                                "卓依婷"
+                            ],
+                            "title": "迎春花"
+                        }
+                    ],
+                    "subtitle": {
+                        "en": "Holiday Playlists",
+                        "ja": "祝日のプレイリスト",
+                        "ko": "명절 플레이리스트",
+                        "zh-Hans": "节日歌单",
+                        "zh-Hant": "節日歌單"
+                    },
+                    "title": {
+                        "en": "New Year Classics",
+                        "ja": "新年の名曲",
+                        "ko": "새해 명곡",
+                        "zh-Hans": "新年经典",
+                        "zh-Hant": "新年經典"
+                    }
+                },
+                {
+                    "id": "new-year-party",
+                    "songs": [
+                        {
+                            "artists": [
+                                "卓依婷"
+                            ],
+                            "title": "迎春花"
+                        },
+                        {
+                            "artists": [
+                                "卓依婷"
+                            ],
+                            "title": "新年好"
+                        },
+                        {
+                            "artists": [
+                                "李谷一"
+                            ],
+                            "title": "难忘今宵"
+                        },
+                        {
+                            "artists": [
+                                "孙悦"
+                            ],
+                            "title": "欢乐中国年"
+                        },
+                        {
+                            "artists": [
+                                "祖海"
+                            ],
+                            "title": "好运来"
+                        },
+                        {
+                            "artists": [
+                                "卓依婷"
+                            ],
+                            "title": "恭喜恭喜"
+                        }
+                    ],
+                    "subtitle": {
+                        "en": "Holiday Playlists",
+                        "ja": "祝日のプレイリスト",
+                        "ko": "명절 플레이리스트",
+                        "zh-Hans": "节日歌单",
+                        "zh-Hant": "節日歌單"
+                    },
+                    "title": {
+                        "en": "New Year Party",
+                        "ja": "新年パーティー",
+                        "ko": "새해 파티",
+                        "zh-Hans": "跨年派对",
+                        "zh-Hant": "跨年派對"
+                    }
+                }
+            ],
+            "scene": {
+                "background": {
+                    "height": 1920,
+                    "poster": "https://raw.githubusercontent.com/TheSkyAloha/Aloha-festival/main/new-year-hero.jpg",
+                    "width": 1080
+                },
+                "backgroundPortrait": {
+                    "height": 1920,
+                    "poster": "https://raw.githubusercontent.com/TheSkyAloha/Aloha-festival/main/new-year-hero.jpg",
+                    "width": 1080
+                },
+                "weather": "glitter"
+            },
             "start": "2026-12-30T00:00:00+08:00",
             "style": "newYear",
             "subtitle": {
                 "en": "Songs for the New Year",
                 "ja": "新年の歌",
                 "ko": "새해의 노래",
-                "zh-Hans": "新年的歌",
-                "zh-Hant": "新年的歌"
+                "zh-Hans": "跨年夜的歌，陪你迎接新年",
+                "zh-Hant": "跨年夜的歌，陪你迎接新年"
             },
             "title": {
                 "en": "Happy New Year",
