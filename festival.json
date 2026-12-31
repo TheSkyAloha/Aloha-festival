@@ -10,20 +10,13 @@
             },
             "colors": {
                 "accent": "#FFD166",
-                "background": "#4A0E3A",
+                "background": "#A8124F",
                 "secondaryText": "#FFD9EC",
                 "text": "#FFFFFF",
                 "title": "#FFF3D6",
                 "titleGlow": "#FF5FA2"
             },
             "end": "2027-01-04T23:59:59+08:00",
-            "heroes": [
-                {
-                    "id": "new-year-2027-hero",
-                    "portraitPoster": "https://raw.githubusercontent.com/TheSkyAloha/Aloha-festival/main/new-year-2027-hero.jpg",
-                    "poster": "https://raw.githubusercontent.com/TheSkyAloha/Aloha-festival/main/new-year-2027-hero.jpg"
-                }
-            ],
             "id": "new-year-2027",
             "music": [
                 {
@@ -103,16 +96,26 @@
             ],
             "scene": {
                 "background": {
-                    "height": 960,
-                    "poster": "https://raw.githubusercontent.com/TheSkyAloha/Aloha-festival/main/new-year-2027-bg.jpg",
-                    "width": 540
+                    "height": 1080,
+                    "poster": "https://raw.githubusercontent.com/TheSkyAloha/Aloha-festival/main/new-year-2027-sky-wide.jpg",
+                    "width": 1920
                 },
                 "backgroundPortrait": {
-                    "height": 960,
-                    "poster": "https://raw.githubusercontent.com/TheSkyAloha/Aloha-festival/main/new-year-2027-bg.jpg",
-                    "width": 540
+                    "height": 1920,
+                    "poster": "https://raw.githubusercontent.com/TheSkyAloha/Aloha-festival/main/new-year-2027-sky-tall.jpg",
+                    "width": 1080
                 },
-                "weather": "glitter"
+                "overlay": {
+                    "height": 639,
+                    "poster": "https://raw.githubusercontent.com/TheSkyAloha/Aloha-festival/main/new-year-2027-overlay-wide.png",
+                    "width": 1920
+                },
+                "overlayPortrait": {
+                    "height": 1152,
+                    "poster": "https://raw.githubusercontent.com/TheSkyAloha/Aloha-festival/main/new-year-2027-overlay-tall.png",
+                    "width": 1080
+                },
+                "weather": "none"
             },
             "start": "2026-12-30T00:00:00+08:00",
             "style": "newYear",
