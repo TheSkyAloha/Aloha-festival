@@ -6,203 +6,129 @@
                 "platforms": [
                     "ios"
                 ],
-                "snowfall": true
+                "snowfall": false
             },
             "colors": {
                 "accent": "#FFD166",
-                "background": "#7A1038",
-                "secondaryText": "#FFE3EE",
+                "background": "#4A0E3A",
+                "secondaryText": "#FFD9EC",
                 "text": "#FFFFFF",
                 "title": "#FFF3D6",
-                "titleGlow": "#FF9EC6"
+                "titleGlow": "#FF5FA2"
             },
             "end": "2027-01-04T23:59:59+08:00",
             "heroes": [
                 {
-                    "id": "new-year-hero",
-                    "portraitPoster": "https://raw.githubusercontent.com/TheSkyAloha/Aloha-festival/main/new-year-hero.jpg",
-                    "poster": "https://raw.githubusercontent.com/TheSkyAloha/Aloha-festival/main/new-year-hero.jpg"
+                    "id": "new-year-2027-hero",
+                    "portraitPoster": "https://raw.githubusercontent.com/TheSkyAloha/Aloha-festival/main/new-year-2027-hero.jpg",
+                    "poster": "https://raw.githubusercontent.com/TheSkyAloha/Aloha-festival/main/new-year-2027-hero.jpg"
                 }
             ],
             "id": "new-year-2027",
             "music": [
                 {
                     "artists": [
-                        "卓依婷"
+                        "G.E.M.邓紫棋"
                     ],
-                    "title": "恭喜恭喜"
+                    "title": "倒数"
                 },
                 {
                     "artists": [
-                        "祖海"
+                        "ABBA"
                     ],
-                    "title": "好运来"
+                    "title": "Happy New Year"
                 },
                 {
                     "artists": [
-                        "孙悦"
+                        "Mariah Carey"
                     ],
-                    "title": "欢乐中国年"
+                    "title": "Auld Lang Syne"
                 },
                 {
                     "artists": [
-                        "李谷一"
+                        "Katy Perry"
                     ],
-                    "title": "难忘今宵"
+                    "title": "Firework"
                 },
                 {
                     "artists": [
-                        "卓依婷"
+                        "逃跑计划"
                     ],
-                    "title": "新年好"
+                    "title": "夜空中最亮的星"
                 },
                 {
                     "artists": [
-                        "卓依婷"
+                        "朴树"
                     ],
-                    "title": "迎春花"
+                    "title": "New Boy"
                 }
             ],
             "playlists": [
                 {
-                    "id": "new-year-classics",
-                    "songs": [
-                        {
-                            "artists": [
-                                "卓依婷"
-                            ],
-                            "title": "恭喜恭喜"
-                        },
-                        {
-                            "artists": [
-                                "祖海"
-                            ],
-                            "title": "好运来"
-                        },
-                        {
-                            "artists": [
-                                "孙悦"
-                            ],
-                            "title": "欢乐中国年"
-                        },
-                        {
-                            "artists": [
-                                "李谷一"
-                            ],
-                            "title": "难忘今宵"
-                        },
-                        {
-                            "artists": [
-                                "卓依婷"
-                            ],
-                            "title": "新年好"
-                        },
-                        {
-                            "artists": [
-                                "卓依婷"
-                            ],
-                            "title": "迎春花"
-                        }
-                    ],
+                    "id": "countdown",
+                    "query": "跨年倒计时",
                     "subtitle": {
-                        "en": "Holiday Playlists",
-                        "ja": "祝日のプレイリスト",
-                        "ko": "명절 플레이리스트",
-                        "zh-Hans": "节日歌单",
-                        "zh-Hant": "節日歌單"
+                        "en": "Real playlists",
+                        "ja": "本物のプレイリスト",
+                        "ko": "실제 플레이리스트",
+                        "zh-Hans": "真实歌单",
+                        "zh-Hant": "真实歌单"
                     },
                     "title": {
-                        "en": "New Year Classics",
-                        "ja": "新年の名曲",
-                        "ko": "새해 명곡",
-                        "zh-Hans": "新年经典",
-                        "zh-Hant": "新年經典"
+                        "en": "New Year Countdown",
+                        "ja": "カウントダウン",
+                        "ko": "카운트다운",
+                        "zh-Hans": "跨年倒计时",
+                        "zh-Hant": "跨年倒计时"
                     }
                 },
                 {
                     "id": "new-year-party",
-                    "songs": [
-                        {
-                            "artists": [
-                                "卓依婷"
-                            ],
-                            "title": "迎春花"
-                        },
-                        {
-                            "artists": [
-                                "卓依婷"
-                            ],
-                            "title": "新年好"
-                        },
-                        {
-                            "artists": [
-                                "李谷一"
-                            ],
-                            "title": "难忘今宵"
-                        },
-                        {
-                            "artists": [
-                                "孙悦"
-                            ],
-                            "title": "欢乐中国年"
-                        },
-                        {
-                            "artists": [
-                                "祖海"
-                            ],
-                            "title": "好运来"
-                        },
-                        {
-                            "artists": [
-                                "卓依婷"
-                            ],
-                            "title": "恭喜恭喜"
-                        }
-                    ],
+                    "query": "New Year Party 跨年派对",
                     "subtitle": {
-                        "en": "Holiday Playlists",
-                        "ja": "祝日のプレイリスト",
-                        "ko": "명절 플레이리스트",
-                        "zh-Hans": "节日歌单",
-                        "zh-Hant": "節日歌單"
+                        "en": "Real playlists",
+                        "ja": "本物のプレイリスト",
+                        "ko": "실제 플레이리스트",
+                        "zh-Hans": "真实歌单",
+                        "zh-Hant": "真实歌单"
                     },
                     "title": {
                         "en": "New Year Party",
                         "ja": "新年パーティー",
                         "ko": "새해 파티",
                         "zh-Hans": "跨年派对",
-                        "zh-Hant": "跨年派對"
+                        "zh-Hant": "跨年派对"
                     }
                 }
             ],
             "scene": {
                 "background": {
-                    "height": 1920,
-                    "poster": "https://raw.githubusercontent.com/TheSkyAloha/Aloha-festival/main/new-year-hero.jpg",
-                    "width": 1080
+                    "height": 960,
+                    "poster": "https://raw.githubusercontent.com/TheSkyAloha/Aloha-festival/main/new-year-2027-bg.jpg",
+                    "width": 540
                 },
                 "backgroundPortrait": {
-                    "height": 1920,
-                    "poster": "https://raw.githubusercontent.com/TheSkyAloha/Aloha-festival/main/new-year-hero.jpg",
-                    "width": 1080
+                    "height": 960,
+                    "poster": "https://raw.githubusercontent.com/TheSkyAloha/Aloha-festival/main/new-year-2027-bg.jpg",
+                    "width": 540
                 },
                 "weather": "glitter"
             },
             "start": "2026-12-30T00:00:00+08:00",
             "style": "newYear",
             "subtitle": {
-                "en": "Songs for the New Year",
-                "ja": "新年の歌",
-                "ko": "새해의 노래",
-                "zh-Hans": "跨年夜的歌，陪你迎接新年",
-                "zh-Hant": "跨年夜的歌，陪你迎接新年"
+                "en": "Countdown songs into 2027",
+                "ja": "カウントダウンの歌で2027へ",
+                "ko": "카운트다운 노래와 함께 2027로",
+                "zh-Hans": "倒计时响起，陪你跨进 2027",
+                "zh-Hant": "倒计时响起，陪你跨进 2027"
             },
             "title": {
                 "en": "Happy New Year",
                 "ja": "明けましておめでとう",
                 "ko": "새해 복 많이 받으세요",
                 "zh-Hans": "新年快乐",
-                "zh-Hant": "新年快樂"
+                "zh-Hant": "新年快乐"
             }
         }
     ]
